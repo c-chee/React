@@ -5,9 +5,53 @@ body {
     sans-serif;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+
+  width: 100vw;
+  height: 100vh;
+  background-color: rgb(218, 255, 218);
 }
 
 code {
   font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
     monospace;
 }
+
+#root {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+}
+
+.info-card-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-content: center;
+  align-items: center;
+  gap: 1em;
+  margin: 1em;
+}
+
+.info-card {
+  display: flex;
+  justify-content: center;
+  align-content: center;
+  align-items: center;
+  background-color: rgb(255, 255, 221);
+  padding: 0.5em 2em;
+  border-radius: 0.25em;
+  border: 1px solid black;
+}
+
+.img-container {
+  margin-right: 1em;
+}
+
+.img-container img {
+  /* background: white ; */
+  padding: 0.5em;
+}
+
+

@@ -83,9 +83,24 @@ class App extends React.Component {
 
     this.state = {
       people: [
-        { name: "Christine C.", phone: "123-456-7890", dob: "Dec 12, 2000" },
-        { name: "Stephanie P.", phone: "234-567-8910", dob: "Nov 11, 1999" },
-        { name: "Cynthia R.", phone: "345-678-9120", dob: "Oct 10, 1998" }
+        { 
+          image: "/images/chiikawa_momonga.webp",
+          name: "Christine C.", 
+          phone: "123-456-7890", 
+          dob: "Dec 12, 2000" 
+        },
+        { 
+          image: "/images/chiikawa_shisa.png",
+          name: "Stephanie P.", 
+          phone: "234-567-8910", 
+          dob: "Nov 11, 1999" 
+        },
+        { 
+          image: "/images/chiikawa_main.png",
+          name: "Cynthia R.", 
+          phone: "345-678-9120", 
+          dob: "Oct 10, 1998" 
+        }
       ]
     };
 
@@ -93,7 +108,7 @@ class App extends React.Component {
 
   render() {
       return (
-        <div>
+        <div className = "info-card-container">
           {this.state.people.map((person, index) => (
               <BasicInfo key={index} person={person} />
           ))}
